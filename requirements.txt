@@ -23,7 +23,7 @@ google-auth==2.35.0
 google-auth-oauthlib==1.2.1
 google-auth-httplib2==0.2.0
 PyJWT==2.8.0
-plaid-python==40.1.0
+plaid-python==48.2.0
 stripe==11.4.0
 google-cloud-storage==2.18.2
 google-cloud-tasks==2.16.4
