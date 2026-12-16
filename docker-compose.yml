@@ -1,0 +1,76 @@
+# Run the whole of Zeno locally with one command:
+#
+#   docker compose up
+#
+# Web:  http://localhost:5173
+# API:  http://localhost:5001
+#
+# Receipt reading needs an Anthropic key. Put CLAUDE_API_KEY=... in a .env file
+# next to this one (or export it) before starting. Everything else is optional.
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: zeno
+      POSTGRES_PASSWORD: zeno
+      POSTGRES_DB: zeno
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zeno"]
+      interval: 3s
+      retries: 20
+
+  # Applies migrations and seeds categories once, then exits.
+  migrate:
+    build: .
+    command: sh -c "flask db upgrade && flask seed-categories"
+    environment: &api-env
+      FLASK_APP: app.py
+      FLASK_ENV: development
+      DATABASE_URL: postgresql://zeno:zeno@db:5432/zeno
+      # Local-only defaults. Never use these anywhere real.
+      SECRET_KEY: local-dev-secret-change-me-0123456789abcdef
+      JWT_SECRET_KEY: local-dev-jwt-secret-change-me-0123456789
+      STORAGE_BACKEND: memory
+      TASK_BACKEND: inline
+      FRONTEND_URL: http://localhost:5173
+      CLAUDE_API_KEY: ${CLAUDE_API_KEY:-}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:-}
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    build: .
+    environment:
+      <<: *api-env
+      PORT: "5001"
+    # One worker: the local storage backend keeps files in memory.
+    command: sh -c 'exec gunicorn app:app --bind 0.0.0.0:5001 --workers 1 --threads 8 --access-logfile -'
+    ports:
+      - "5001:5001"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    image: node:20-alpine
+    working_dir: /repo
+    command: sh -c "npm ci --no-audit --no-fund && npm run dev --workspace=zeno-web -- --host 0.0.0.0 --port 5173"
+    environment:
+      VITE_API_URL: http://localhost:5001/api
+      VITE_ADMIN_EMAILS: ${ADMIN_EMAILS:-}
+    volumes:
+      - .:/repo
+      # Keep Linux packages separate from any node_modules on your machine.
+      - node-modules:/repo/node_modules
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api
+
+volumes:
+  db-data:
+  node-modules:

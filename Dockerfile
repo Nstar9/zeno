@@ -1,13 +1,14 @@
-# Zeno API — Cloud Run
+# Zeno API
 #
 # Two things here are deliberate and easy to get wrong:
 #
-# 1. We bind to $PORT. Cloud Run assigns it (8080 by default) and a container
-#    that hardcodes a port never passes its health check.
-# 2. We do NOT run migrations at container start. Cloud Run autoscales, so N
-#    instances booting together would race the same migration. Migrations run
-#    once from CI before the new revision is deployed. See
-#    .github/workflows/deploy.yml.
+# 1. We bind to $PORT. Cloud Run and most container hosts assign it (8080 by
+#    default), and a container that hardcodes a port never passes its health
+#    check.
+# 2. We do NOT run migrations at container start. Autoscaled instances booting
+#    together would race the same migration. Run `flask db upgrade` once per
+#    release, before the new version takes traffic. (docker-compose.yml does it
+#    in a one-off service for local use.)
 
 FROM python:3.11-slim
 

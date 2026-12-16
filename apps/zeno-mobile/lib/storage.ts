@@ -1,4 +1,15 @@
-import * as SecureStore from 'expo-secure-store';
+import { Platform } from 'react-native';
+import * as NativeSecureStore from 'expo-secure-store';
+
+// SecureStore (Keychain / Keystore) exists only on iOS and Android. In the
+// browser (`expo start --web`) fall back to localStorage so the app still runs.
+const SecureStore = Platform.OS === 'web'
+  ? {
+      getItemAsync: async (key: string) => globalThis.localStorage?.getItem(key) ?? null,
+      setItemAsync: async (key: string, value: string) => { globalThis.localStorage?.setItem(key, value); },
+      deleteItemAsync: async (key: string) => { globalThis.localStorage?.removeItem(key); },
+    }
+  : NativeSecureStore;
 
 const KEYS = {
   access: 'zeno_access_token',
