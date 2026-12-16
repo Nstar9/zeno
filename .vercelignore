@@ -1,0 +1,11 @@
+# Keep Vercel deploy focused on the frontend workspace.
+# Do NOT ignore package.json / lockfiles — monorepo install needs them.
+*.py
+__pycache__/
+requirements.txt
+apps/zeno-mobile/
+docs/
+migrations/
+tests/
+venv/
+.venv/

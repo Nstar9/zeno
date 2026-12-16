@@ -1,0 +1,57 @@
+# Dependencies — never commit installed packages
+node_modules/
+**/node_modules/
+
+# Virtual Environment (root-only — do NOT use bare "env/" or it breaks axios)
+/venv/
+/env/
+/ENV/
+/.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment Variables (CRITICAL - Never commit secrets!)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build outputs
+dist/
+**/dist/
+.expo/
+*.tsbuildinfo
+
+# OS Files
+Thumbs.db

@@ -1,0 +1,23 @@
+# https://zeno.example.com/robots.txt
+User-agent: *
+Allow: /
+
+# App routes — no SEO value
+Disallow: /dashboard
+Disallow: /expenses
+Disallow: /analytics
+Disallow: /budget
+Disallow: /settings
+Disallow: /help
+Disallow: /invite
+Disallow: /app/
+Disallow: /auth/
+
+Sitemap: https://zeno.example.com/sitemap.xml
+
+# Public marketing — allow all crawlers
+Allow: /blog/
+Allow: /compare/
+Allow: /pricing
+Allow: /features/
+Allow: /for/

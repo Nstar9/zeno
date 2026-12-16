@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Zeno Blog — Receipt Scanning &amp; Small Business Expense Tips</title>
+    <link>https://zeno.example.com/blog</link>
+    <description>Guides on AI receipt scanning, small business expense tracking, cash-flow planning, tax deductions, and keeping books clean.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 10 Aug 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://zeno.example.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How Much to Set Aside for Taxes as a Freelancer</title>
+      <link>https://zeno.example.com/blog/how-much-set-aside-for-taxes-freelancer</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/how-much-set-aside-for-taxes-freelancer</guid>
+      <pubDate>Sun, 10 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Freelancer tax set-aside rule of thumb: federal, state, self-employment tax, and how to calculate from your net income.</description>
+    </item>
+    <item>
+      <title>Year-End Expense Checklist for Small Business (2026)</title>
+      <link>https://zeno.example.com/blog/year-end-expense-checklist-small-business</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/year-end-expense-checklist-small-business</guid>
+      <pubDate>Sat, 09 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Small business year-end expense checklist: missing receipts, category cleanup, deduction review, and exports before you file.</description>
+    </item>
+    <item>
+      <title>How to Reconcile Business Credit Card Expenses</title>
+      <link>https://zeno.example.com/blog/reconcile-business-credit-card-expenses</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/reconcile-business-credit-card-expenses</guid>
+      <pubDate>Fri, 08 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Monthly credit card reconciliation for small business: match statements to receipts, catch duplicates, and close books faster.</description>
+    </item>
+    <item>
+      <title>Ask Zeno: AI Expense Assistant Guide (2026)</title>
+      <link>https://zeno.example.com/blog/ask-zeno-ai-expense-assistant-guide</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/ask-zeno-ai-expense-assistant-guide</guid>
+      <pubDate>Thu, 07 Aug 2026 12:00:00 GMT</pubDate>
+      <description>How Ask Zeno works: natural-language questions about spending, budgets, savings goals, and cash runway from your real expense data.</description>
+    </item>
+    <item>
+      <title>Receipt Tracking for Ecommerce Sellers (2026 Guide)</title>
+      <link>https://zeno.example.com/blog/receipt-tracking-for-ecommerce-sellers</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/receipt-tracking-for-ecommerce-sellers</guid>
+      <pubDate>Wed, 06 Aug 2026 12:00:00 GMT</pubDate>
+      <description>How ecommerce and marketplace sellers track business receipts: inventory costs, platform fees, shipping, and tax-ready records.</description>
+    </item>
+    <item>
+      <title>Mileage Deduction vs Actual Vehicle Expenses (2026)</title>
+      <link>https://zeno.example.com/blog/mileage-deduction-vs-actual-expenses</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/mileage-deduction-vs-actual-expenses</guid>
+      <pubDate>Tue, 05 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Standard mileage rate vs actual vehicle expenses for self-employed workers: which to choose, 2026 rates, and what to track.</description>
+    </item>
+    <item>
+      <title>1099 Contractor Expense Tracking Guide (2026)</title>
+      <link>https://zeno.example.com/blog/1099-contractor-expense-tracking-guide</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/1099-contractor-expense-tracking-guide</guid>
+      <pubDate>Mon, 04 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Expense tracking for 1099 contractors: deductible categories, receipt rules, quarterly taxes, and tools that keep Schedule C clean.</description>
+    </item>
+    <item>
+      <title>Bank Sync for Expense Tracking: How Plaid Works</title>
+      <link>https://zeno.example.com/blog/bank-sync-expense-tracking-plaid-guide</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/bank-sync-expense-tracking-plaid-guide</guid>
+      <pubDate>Sun, 03 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Connect your bank for expense tracking via Plaid: read-only sync, missing receipt flags, security, and how Zeno uses transaction data.</description>
+    </item>
+    <item>
+      <title>Zeno vs Wave Accounting (2026 Comparison)</title>
+      <link>https://zeno.example.com/blog/zeno-vs-wave-accounting</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/zeno-vs-wave-accounting</guid>
+      <pubDate>Sat, 02 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Zeno vs Wave: AI expense copilot vs free accounting software. Who each fits, pricing, and when to use one or both.</description>
+    </item>
+    <item>
+      <title>Savings Goals for Freelancers: Tax Reserve &amp; Emergency Fund</title>
+      <link>https://zeno.example.com/blog/savings-goals-freelancers-tax-reserve</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/savings-goals-freelancers-tax-reserve</guid>
+      <pubDate>Fri, 01 Aug 2026 12:00:00 GMT</pubDate>
+      <description>Set savings goals as a freelancer: tax reserve, emergency fund, and equipment — track progress from your real cash flow, not a guess.</description>
+    </item>
+    <item>
+      <title>Calculate Cash Runway for Your Small Business</title>
+      <link>https://zeno.example.com/blog/calculate-cash-runway-small-business</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/calculate-cash-runway-small-business</guid>
+      <pubDate>Thu, 31 Jul 2026 12:00:00 GMT</pubDate>
+      <description>Cash runway explained: how many months you can operate at current burn, why freelancers need it, and how Zeno calculates it from your books.</description>
+    </item>
+    <item>
+      <title>Business Meal Deduction: The 50% Rule Explained</title>
+      <link>https://zeno.example.com/blog/business-meal-deduction-50-percent-rule</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/business-meal-deduction-50-percent-rule</guid>
+      <pubDate>Wed, 30 Jul 2026 12:00:00 GMT</pubDate>
+      <description>Business meal deductions for self-employed workers: the 50% rule, what qualifies, documentation requirements, and common mistakes.</description>
+    </item>
+    <item>
+      <title>Home Office Deduction for Self-Employed (2026 Guide)</title>
+      <link>https://zeno.example.com/blog/home-office-deduction-self-employed-2026</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/home-office-deduction-self-employed-2026</guid>
+      <pubDate>Tue, 29 Jul 2026 12:00:00 GMT</pubDate>
+      <description>Home office deduction for freelancers and self-employed workers: simplified vs regular method, eligibility, and what to document.</description>
+    </item>
+    <item>
+      <title>Quarterly Estimated Taxes for Freelancers (2026 Guide)</title>
+      <link>https://zeno.example.com/blog/quarterly-estimated-taxes-freelancers-2026</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/quarterly-estimated-taxes-freelancers-2026</guid>
+      <pubDate>Mon, 28 Jul 2026 12:00:00 GMT</pubDate>
+      <description>Freelancer quarterly estimated taxes explained: who pays, due dates, safe harbor, and how to set aside the right amount from your books.</description>
+    </item>
+    <item>
+      <title>How to Track Business Expenses Without QuickBooks (2026)</title>
+      <link>https://zeno.example.com/blog/track-business-expenses-without-quickbooks</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/track-business-expenses-without-quickbooks</guid>
+      <pubDate>Sun, 27 Jul 2026 12:00:00 GMT</pubDate>
+      <description>Track business expenses without QuickBooks: AI receipt scanning, categorization, budgets, and tax-ready exports for freelancers and small teams.</description>
+    </item>
+    <item>
+      <title>What Is a Cash-Flow Copilot? (2026 Guide)</title>
+      <link>https://zeno.example.com/blog/cash-flow-copilot-guide</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/cash-flow-copilot-guide</guid>
+      <pubDate>Sat, 26 Jul 2026 18:00:00 GMT</pubDate>
+      <description>What Zeno's AI copilot does for small and medium businesses: receipt capture, budgets, savings goals, runway, and plain-English answers from your real books.</description>
+    </item>
+    <item>
+      <title>Best AI Expense App Alternatives (2026)</title>
+      <link>https://zeno.example.com/blog/ai-expense-app-alternatives-2026</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/ai-expense-app-alternatives-2026</guid>
+      <pubDate>Sat, 26 Jul 2026 18:00:00 GMT</pubDate>
+      <description>Zeno vs Expensify, Ramp, QuickBooks, FreshBooks, and Shoeboxed — who each fits and honest pricing.</description>
+    </item>
+    <item>
+      <title>Best Small Business Expense Tracker (2026)</title>
+      <link>https://zeno.example.com/blog/small-business-expense-tracker</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/small-business-expense-tracker</guid>
+      <pubDate>Sat, 26 Jul 2026 12:00:00 GMT</pubDate>
+      <description>How to choose a small business expense tracker: AI scanning, budgets, savings goals, cash runway, and tax-ready exports.</description>
+    </item>
+    <item>
+      <title>How to Scan Receipts With Your Phone (2026)</title>
+      <link>https://zeno.example.com/blog/how-to-scan-receipts-with-your-phone</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/how-to-scan-receipts-with-your-phone</guid>
+      <pubDate>Sat, 26 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Step-by-step guide to scanning receipts with your phone: camera tips, PDF uploads, email forwarding, and AI extraction.</description>
+    </item>
+    <item>
+      <title>Best Expense Tracker for Freelancers (2026)</title>
+      <link>https://zeno.example.com/blog/best-expense-tracker-for-freelancers</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/best-expense-tracker-for-freelancers</guid>
+      <pubDate>Fri, 25 Jul 2026 00:00:00 GMT</pubDate>
+      <description>What makes the best expense tracker for freelancers: AI receipt scanning, auto-categorization, tax exports, and budgets.</description>
+    </item>
+    <item>
+      <title>Expense App Pricing Compared (2026)</title>
+      <link>https://zeno.example.com/blog/expense-app-pricing-comparison-2026</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/expense-app-pricing-comparison-2026</guid>
+      <pubDate>Thu, 24 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Honest pricing comparison: Zeno vs Expensify, Shoeboxed, QuickBooks, and FreshBooks.</description>
+    </item>
+    <item>
+      <title>Schedule C Deductions for Freelancers</title>
+      <link>https://zeno.example.com/blog/schedule-c-deductions-freelancers</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/schedule-c-deductions-freelancers</guid>
+      <pubDate>Wed, 23 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Common Schedule C deductions for freelancers: meals, software, travel, home office, and how to track them.</description>
+    </item>
+    <item>
+      <title>Email Receipt Forwarding Guide</title>
+      <link>https://zeno.example.com/blog/email-receipt-forwarding-guide</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/email-receipt-forwarding-guide</guid>
+      <pubDate>Mon, 21 Jul 2026 00:00:00 GMT</pubDate>
+      <description>How email receipt forwarding works: automate expense capture by forwarding invoices to one address.</description>
+    </item>
+    <item>
+      <title>Best Expensify Alternatives for Freelancers</title>
+      <link>https://zeno.example.com/blog/expensify-alternatives-for-freelancers</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/expensify-alternatives-for-freelancers</guid>
+      <pubDate>Sat, 19 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Top Expensify alternatives for solo operators: simpler pricing, AI receipt scanning, no per-seat fees.</description>
+    </item>
+    <item>
+      <title>Self-Employed Tax Deductions Checklist (2026)</title>
+      <link>https://zeno.example.com/blog/self-employed-tax-deductions-checklist</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/self-employed-tax-deductions-checklist</guid>
+      <pubDate>Thu, 17 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Checklist of tax deductions for self-employed workers: what counts, what receipts you need, and how to track all year.</description>
+    </item>
+    <item>
+      <title>How to Catch Duplicate Expense Claims Before Tax Season</title>
+      <link>https://zeno.example.com/blog/duplicate-expense-claims</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/duplicate-expense-claims</guid>
+      <pubDate>Wed, 16 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Why duplicate receipts happen, the audit risk, and how automatic duplicate detection keeps your books clean.</description>
+    </item>
+    <item>
+      <title>Lost a Receipt for a Business Expense? What to Do</title>
+      <link>https://zeno.example.com/blog/lost-receipt-business-expense</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/lost-receipt-business-expense</guid>
+      <pubDate>Mon, 14 Jul 2026 00:00:00 GMT</pubDate>
+      <description>Steps to take when you lose a receipt, how to document the expense, and how tools like Zeno help catch missing receipts earlier.</description>
+    </item>
+    <item>
+      <title>How to Organize Receipts for Taxes as a Freelancer</title>
+      <link>https://zeno.example.com/blog/how-to-organize-receipts-for-taxes</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/how-to-organize-receipts-for-taxes</guid>
+      <pubDate>Sat, 12 Jul 2026 00:00:00 GMT</pubDate>
+      <description>A practical system to organize business receipts for quarterly and annual taxes — including AI scanning and export tips.</description>
+    </item>
+    <item>
+      <title>Best Receipt Scanner App for Freelancers (2026)</title>
+      <link>https://zeno.example.com/blog/best-receipt-scanner-for-freelancers</link>
+      <guid isPermaLink="true">https://zeno.example.com/blog/best-receipt-scanner-for-freelancers</guid>
+      <pubDate>Thu, 10 Jul 2026 00:00:00 GMT</pubDate>
+      <description>What to look for in a receipt scanner if you freelance: AI accuracy, email forward, tax exports, and cleanup.</description>
+    </item>
+  </channel>
+</rss>

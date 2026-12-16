@@ -1,0 +1,162 @@
+/* Zeno Console theme system — CSS variables + interaction utilities.
+   Scoped to .zeno-console so it never touches marketing/auth pages.
+   Dark is the default; [data-theme="light"] overrides. Tokens ported
+   1:1 from the Zeno Console design handoff. */
+
+.zeno-console {
+  --acc: #2DD4BF;
+  --accD: #0E8C80;
+  --danger: #F2616B;
+  --warn: #F0A861;
+
+  /* dark (default) */
+  --bg: #06100F;
+  --panel: #081714;
+  --line: rgba(255, 255, 255, .06);
+  --line2: rgba(255, 255, 255, .04);
+  --card: rgba(255, 255, 255, .028);
+  /* Opaque surface for anything floating over content. --card is
+     translucent by design and shows the page through a modal. */
+  --overlay: #0D1A18;
+  --cardbd: rgba(255, 255, 255, .07);
+  --chip: rgba(255, 255, 255, .035);
+  --chipbd: rgba(255, 255, 255, .1);
+  --hov: rgba(255, 255, 255, .02);
+  --txt: #ECF5F3;
+  --hd: #F2F8F7;
+  --sub: #7E9995;
+  --mut: #557370;
+  --b2: #C7DAD6;
+  --accTxt: #5EEAD4;
+  --accLink: #2DD4BF;
+  --redSub: #D98A90;
+  --onAcc: #06222A;
+  --accSoft: rgba(45, 212, 191, .08);
+  --accBd: rgba(45, 212, 191, .25);
+
+  font-family: 'Hanken Grotesk', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--txt);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.zeno-console[data-theme="light"] {
+  --bg: #F2F7F6;
+  --panel: #FFFFFF;
+  --line: rgba(8, 35, 32, .09);
+  --line2: rgba(8, 35, 32, .06);
+  --card: #FFFFFF;
+  --overlay: #FFFFFF;
+  --cardbd: rgba(8, 35, 32, .1);
+  --chip: rgba(8, 35, 32, .03);
+  --chipbd: rgba(8, 35, 32, .14);
+  --hov: rgba(8, 35, 32, .025);
+  --txt: #132C28;
+  --hd: #0A1F1C;
+  --sub: #5B7470;
+  --mut: #8AA19D;
+  --b2: #33504B;
+  --accTxt: #0E8C80;
+  --accLink: #0E8C80;
+  --redSub: #C4626B;
+  --onAcc: #FFFFFF;
+  --accSoft: rgba(14, 140, 128, .07);
+  --accBd: rgba(14, 140, 128, .3);
+}
+
+.zeno-console ::-webkit-scrollbar { width: 10px; height: 10px; }
+.zeno-console ::-webkit-scrollbar-thumb {
+  background: rgba(128, 150, 146, .25);
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+.zeno-console ::-webkit-scrollbar-track { background: transparent; }
+.zeno-console input::placeholder { color: var(--mut); }
+
+@keyframes zBlink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+@keyframes zUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.zc-up { animation: zUp .3s ease both; }
+.zc-blink { animation: zBlink 2s ease-in-out infinite; }
+
+/* interaction utilities (replace the design's style-hover directives) */
+.zc-hoverbd { transition: border-color .15s; }
+.zc-hoverbd:hover { border-color: var(--accBd) !important; }
+.zc-hoverbd-red { transition: border-color .15s; }
+.zc-hoverbd-red:hover { border-color: rgba(242, 97, 107, .5) !important; }
+.zc-hoverbd-acc:hover { border-color: rgba(45, 212, 191, .5) !important; }
+
+.zc-row { transition: background .15s; }
+.zc-row:hover { background: var(--hov); }
+
+.zc-navbtn { transition: background .15s, color .15s; }
+.zc-navbtn:hover:not(.zc-active) { color: var(--txt); }
+
+.zc-lift { transition: transform .15s; }
+.zc-lift:hover { transform: translateY(-1px); }
+
+.zc-menuitem { transition: background .12s; }
+.zc-menuitem:hover { background: var(--hov); }
+
+.zc-focusbd { transition: border-color .15s; }
+.zc-focusbd:focus { border-color: var(--accBd); }
+
+/* shell layout + responsive sidebar */
+.zc-shell {
+  display: grid;
+  grid-template-columns: 236px 1fr;
+  height: 100vh;
+  overflow: hidden;
+}
+.zc-hamburger { display: none; }
+.zc-backdrop { display: none; }
+
+@media (max-width: 900px) {
+  .zc-shell { grid-template-columns: 1fr; }
+  .zc-sidebar {
+    position: fixed;
+    left: 0; top: 0; bottom: 0;
+    width: 236px;
+    z-index: 60;
+    transform: translateX(-105%);
+    transition: transform .25s ease;
+  }
+  .zc-sidebar.zc-open { transform: none; }
+  .zc-hamburger { display: inline-flex !important; }
+  .zc-backdrop.zc-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .45);
+    z-index: 50;
+  }
+}
+
+/* card grids collapse gracefully */
+@media (max-width: 720px) {
+  .zc-kpigrid { grid-template-columns: 1fr 1fr !important; }
+  .zc-2col { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 480px) {
+  .zc-kpigrid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 760px) {
+  .zc-syncpill { display: none !important; }
+}
+@media (max-width: 560px) {
+  .zc-uploadbtn { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zeno-console *, .zeno-console *::before, .zeno-console *::after {
+    animation-duration: .001ms !important;
+  }
+}
+
+/* Books and Review use a month list beside the detail. On a phone the two
+   columns would each be too narrow to read an amount, so they stack. The
+   !important is needed to beat the inline grid-template-columns. */
+@media (max-width: 760px) {
+  .zc-close-grid { grid-template-columns: 1fr !important; }
+}

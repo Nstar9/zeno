@@ -1,0 +1,25 @@
+# Keep the build context small and secrets out of the image.
+.git
+.github
+venv
+node_modules
+__pycache__
+**/__pycache__
+*.pyc
+.pytest_cache
+.env
+.env.*
+!.env.example
+*.dump
+*.sql
+
+# Frontends deploy to Vercel; they have no business in the API image.
+apps
+packages
+
+# Docs and local scratch
+docs
+*.md
+!README.md
+.claude
+.vercel

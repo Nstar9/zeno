@@ -1,0 +1,5 @@
+# App-level ignore only (root vercel.json drives the monorepo deploy)
+dist
+.env
+.env.*
+!.env.example

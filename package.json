@@ -1,0 +1,14 @@
+{
+  "name": "zeno",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=zeno-web",
+    "dev:mobile": "npm run start --workspace=zeno-mobile",
+    "build:web": "npm run build --workspace=zeno-web",
+    "build:zeno-web": "npm run build --workspace=zeno-web"
+  }
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "fixture-clean-cafe",
+    "notes": "Synthetic. A clean, unambiguous receipt — the easy case.",
+    "prediction": {
+      "vendor": "Blue Bottle Coffee",
+      "amount": 10.62,
+      "date": "2026-03-04",
+      "category": "Meals & Entertainment",
+      "currency": "USD",
+      "confidence": 0.97
+    },
+    "expected": {
+      "vendor": "Blue Bottle Coffee",
+      "amount": 10.62,
+      "date": "2026-03-04",
+      "category": "Meals & Entertainment",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "fixture-store-number",
+    "notes": "Synthetic. Merchant string carries a store number and a suffix; the same shop to a human.",
+    "prediction": {
+      "vendor": "WHOLE FOODS MARKET #10312",
+      "amount": 64.2,
+      "date": "2026-03-06",
+      "category": "Office Supplies",
+      "currency": "USD",
+      "confidence": 0.88
+    },
+    "expected": {
+      "vendor": "Whole Foods Market",
+      "amount": 64.2,
+      "date": "2026-03-06",
+      "category": "Office Supplies",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "fixture-wrong-category",
+    "notes": "Synthetic. Everything right except the category — the most common real miss, and it changes the Schedule C line.",
+    "prediction": {
+      "vendor": "United Airlines",
+      "amount": 842.3,
+      "date": "2026-05-09",
+      "category": "Other",
+      "currency": "USD",
+      "confidence": 0.71
+    },
+    "expected": {
+      "vendor": "United Airlines",
+      "amount": 842.3,
+      "date": "2026-05-09",
+      "category": "Travel",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "fixture-off-by-one-day",
+    "notes": "Synthetic. A date one day out — invisible in a demo, wrong tax quarter at a boundary.",
+    "prediction": {
+      "vendor": "WeWork",
+      "amount": 400.0,
+      "date": "2026-03-31",
+      "category": "Utilities",
+      "currency": "USD",
+      "confidence": 0.93
+    },
+    "expected": {
+      "vendor": "WeWork",
+      "amount": 400.0,
+      "date": "2026-04-01",
+      "category": "Utilities",
+      "currency": "USD"
+    }
+  },
+  {
+    "id": "fixture-cents-wrong",
+    "notes": "Synthetic. Amount out by a cent. Money is not approximately right.",
+    "prediction": {
+      "vendor": "Adobe",
+      "amount": 54.98,
+      "date": "2026-03-01",
+      "category": "Software & Subscriptions",
+      "currency": "USD",
+      "confidence": 0.99
+    },
+    "expected": {
+      "vendor": "Adobe Creative Cloud",
+      "amount": 54.99,
+      "date": "2026-03-01",
+      "category": "Software & Subscriptions",
+      "currency": "USD"
+    }
+  }
+]
